@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-display: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Professional Architectural Light Mode Tokens */
+:root {
+  color-scheme: light;
+  --bg-canvas: #f6f8fc;
+  --bg-band: #edf2f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5fa;
+  --bg-footer: #ebf0f7;
+  --border-hairline: rgba(15, 23, 42, 0.11);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --text-primary: #0b1324;
+  --text-secondary: #3b4c66;
+  --text-muted: #5c6e89;
+  --accent-primary: #0284c7;
+  --accent-secondary: #4f46e5;
+  --grid-line: rgba(15, 23, 42, 0.06);
+  --ambient-top: rgba(2, 132, 199, 0.08);
+  --ambient-side: rgba(79, 70, 229, 0.06);
+  --card-shadow: 0 12px 32px -16px rgba(15, 23, 42, 0.12), 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+/* Default Executive Dark Navy Mode Tokens */
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #070b14;
+  --bg-band: rgba(10, 16, 29, 0.72);
+  --bg-surface: #0d1424;
+  --bg-elevated: #121c30;
+  --bg-footer: #050810;
+  --border-hairline: rgba(148, 163, 184, 0.15);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --text-primary: #f4f7fb;
+  --text-secondary: #a2b0c6;
+  --text-muted: #7b8aa3;
+  --accent-primary: #38bdf8;
+  --accent-secondary: #818cf8;
+  --grid-line: rgba(148, 163, 184, 0.055);
+  --ambient-top: rgba(56, 189, 248, 0.09);
+  --ambient-side: rgba(129, 140, 248, 0.07);
+  --card-shadow: 0 24px 56px -24px rgba(2, 6, 23, 0.78);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  letter-spacing: 0.006em;
+  overflow-x: clip;
+  transition: background-color 200ms ease, color 200ms ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+/* Subtle atmospheric studio lighting for both Light and Dark themes */
+.ambient-canvas {
+  background-image:
+    radial-gradient(62% 45% at 18% 0%, var(--ambient-top) 0%, transparent 70%),
+    radial-gradient(48% 38% at 88% 14%, var(--ambient-side) 0%, transparent 72%);
+}
+
+/* Precision architectural grid texture */
+.arch-grid-surface {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Elevation card shadow helper */
+.surface-shadow {
+  box-shadow: var(--card-shadow);
+}
+
+/* 3D depth card utilities */
+.perspective-stage {
+  perspective: 1100px;
+}
+
+.tilt-card-surface {
+  transform-style: preserve-3d;
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    background-color 200ms ease;
+  will-change: transform;
+}
+
+.tilt-card-depth {
+  transform: translateZ(18px);
+}
+
+/* Subtle floating depth plate for portrait framing */
+@keyframes floatPlate {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.float-subtle {
+  animation: floatPlate 7s ease-in-out infinite;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .float-subtle {
+    animation: none;
+  }
+
+  .tilt-card-surface {
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+    transform: none !important;
+  }
+}

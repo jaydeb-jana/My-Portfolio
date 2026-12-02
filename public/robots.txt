@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the domain below with your confirmed production domain before final deployment
+Sitemap: https://jaydebjana.example.com/sitemap.xml
