@@ -47,6 +47,9 @@ export const metadata = {
     shortcut: [MAIN_FAVICON_PATH],
     apple: [MAIN_FAVICON_PATH],
   },
+  verification: {
+    google: 'TbPsFplhjlTrNU-XtFbfIH87xVLEYQXlMb2BRYKm2Do',
+  },
   robots: {
     index: true,
     follow: true,
