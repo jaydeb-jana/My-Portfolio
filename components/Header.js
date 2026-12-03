@@ -20,16 +20,17 @@ export default function Header() {
           href="/"
           className="group inline-flex items-center gap-3 whitespace-nowrap shrink-0"
         >
-          <span className="relative flex h-10 w-10 shrink-0 overflow-hidden rounded-full bg-[#050A14] shadow-sm ring-1 ring-sky-500/35 transition-transform duration-150 group-hover:scale-[1.04] dark:ring-sky-400/45">
+          <span className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-transform duration-150 group-hover:scale-[1.04]">
             <Image
               src={brandLogo.localSrc}
               alt={brandLogo.alt}
-              width={80}
-              height={80}
+              width={512}
+              height={512}
+              quality={100}
               priority
-              sizes="40px"
+              sizes="256px"
               referrerPolicy="no-referrer"
-              className="h-full w-full object-cover object-center"
+              className="h-full w-full rounded-full object-contain drop-shadow-[0_2px_6px_rgba(2,132,199,0.22)]"
             />
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-[#0B1324] transition-colors group-hover:text-sky-700 dark:text-[#F4F7FB] dark:group-hover:text-sky-300">

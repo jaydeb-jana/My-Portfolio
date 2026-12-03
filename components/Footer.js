@@ -23,15 +23,16 @@ export default function Footer() {
               href="/"
               className="inline-flex items-center gap-3 font-display text-xl font-bold tracking-tight text-[#0B1324] dark:text-[#F4F7FB]"
             >
-              <span className="h-10 w-10 overflow-hidden rounded-full bg-[#050A14] ring-1 ring-sky-500/35 dark:ring-sky-400/45 shrink-0">
+              <span className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full">
                 <Image
                   src={brandLogo.localSrc}
                   alt={brandLogo.alt}
-                  width={80}
-                  height={80}
-                  sizes="40px"
+                  width={512}
+                  height={512}
+                  quality={100}
+                  sizes="256px"
                   referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover object-center"
+                  className="h-full w-full rounded-full object-contain drop-shadow-[0_2px_6px_rgba(2,132,199,0.22)]"
                 />
               </span>
               <span>{PROFILE.name}</span>

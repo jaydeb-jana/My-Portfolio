@@ -227,14 +227,16 @@ export default function ChatWidget() {
             {/* Executive Header */}
             <header className="relative flex items-center justify-between gap-3 border-b border-slate-200/90 bg-[#0B1324] px-4 py-4 text-white dark:border-slate-800/90 dark:bg-[#0D1628]">
               <div className="flex min-w-0 items-center gap-3">
-                <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full ring-2 ring-white/15 bg-slate-800">
+                <div className="relative h-11 w-11 shrink-0 rounded-full">
                   <Image
                     src={AVATAR_SRC}
-                    alt="Jaydeb Jana portrait"
-                    width={40}
-                    height={40}
+                    alt="Jaydeb Jana official logo"
+                    width={256}
+                    height={256}
+                    quality={100}
+                    sizes="192px"
                     referrerPolicy="no-referrer"
-                    className="h-full w-full object-cover object-top"
+                    className="h-full w-full rounded-full object-contain"
                   />
                 </div>
                 <div className="min-w-0">
@@ -287,14 +289,16 @@ export default function ChatWidget() {
                     className={`flex items-end gap-2 ${isUser ? 'justify-end' : 'justify-start'}`}
                   >
                     {!isUser ? (
-                      <div className="relative mb-0.5 h-7 w-7 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-white dark:border-slate-700/80 dark:bg-[#121C30]">
+                      <div className="relative mb-0.5 h-7 w-7 shrink-0 rounded-full">
                         <Image
                           src={AVATAR_SRC}
                           alt=""
-                          width={28}
-                          height={28}
+                          width={128}
+                          height={128}
+                          quality={100}
+                          sizes="96px"
                           referrerPolicy="no-referrer"
-                          className="h-full w-full object-cover object-top"
+                          className="h-full w-full rounded-full object-contain"
                         />
                       </div>
                     ) : null}
@@ -359,14 +363,16 @@ export default function ChatWidget() {
                   aria-live="polite"
                   aria-busy="true"
                 >
-                  <div className="relative mb-0.5 h-7 w-7 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-white dark:border-slate-700/80 dark:bg-[#121C30]">
+                  <div className="relative mb-0.5 h-7 w-7 shrink-0 rounded-full">
                     <Image
                       src={AVATAR_SRC}
                       alt=""
-                      width={28}
-                      height={28}
+                      width={128}
+                      height={128}
+                      quality={100}
+                      sizes="96px"
                       referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover object-top"
+                      className="h-full w-full rounded-full object-contain"
                     />
                   </div>
                   <div className="inline-flex items-center gap-2 rounded-2xl rounded-bl-sm border border-slate-200/95 bg-white px-4 py-2.5 text-xs font-medium text-[#5C6E89] dark:border-slate-800/90 dark:bg-[#10192B] dark:text-[#A2B0C6]">
@@ -419,7 +425,7 @@ export default function ChatWidget() {
               onSubmit={handleSubmit}
               className="border-t border-slate-200/90 bg-white px-3.5 py-3 dark:border-slate-800/90 dark:bg-[#0B1221]"
             >
-              <div className="flex items-center gap-2 rounded-full border border-slate-200/95 bg-[#F6F8FC] p-1.5 pl-4 transition-colors focus-within:border-sky-600 focus-within:bg-white dark:border-slate-700/90 dark:bg-[#070B14] dark:focus-within:border-sky-400 dark:focus-within:bg-[#0A101E]">
+              <div className="flex items-center gap-2 rounded-full border border-slate-200/95 bg-[#F6F8FC] p-1.5 pl-4 transition-all focus-within:border-sky-600 focus-within:bg-white focus-within:ring-2 focus-within:ring-sky-500/20 dark:border-slate-700/90 dark:bg-[#070B14] dark:focus-within:border-sky-400 dark:focus-within:bg-[#0A101E] dark:focus-within:ring-sky-400/25">
                 <label htmlFor="jaydeb-ai-input" className="sr-only">
                   Ask a question about Jaydeb Jana
                 </label>
@@ -433,7 +439,7 @@ export default function ChatWidget() {
                   maxLength={1500}
                   autoComplete="off"
                   placeholder="Ask anything about Jaydeb Jana..."
-                  className="h-9 min-w-0 flex-1 bg-transparent text-sm text-[#0B1324] placeholder:text-[#5C6E89] focus:outline-none disabled:opacity-60 dark:text-[#F4F7FB] dark:placeholder:text-[#7B8AA3]"
+                  className="h-9 min-w-0 flex-1 bg-transparent text-sm text-[#0B1324] placeholder:text-[#5C6E89] focus:outline-none focus-visible:outline-none disabled:opacity-60 dark:text-[#F4F7FB] dark:placeholder:text-[#7B8AA3]"
                 />
                 <button
                   type="submit"
