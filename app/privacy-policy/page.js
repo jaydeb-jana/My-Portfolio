@@ -97,9 +97,10 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>
               This website does <strong className="text-[#0B1324] dark:text-[#F4F7FB]">not</strong>{' '}
-              operate a backend server, database, user account system, or automated personal data
-              collection pipeline. Visiting and reading pages on this portfolio does not submit your
-              personal information to any server controlled by this site.
+              operate a user account database, advertising profile store, or automated tracking
+              pipeline. If you choose to use the optional Jaydeb AI chat assistant (powered by
+              Arventa Ventures using Google Gemini API), the messages you send are processed solely
+              to generate an immediate reply and are not stored in any database by this portfolio.
             </p>
             <p>
               Please note that standard static web hosting providers (such as shared hosting,

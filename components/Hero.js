@@ -44,7 +44,7 @@ export default function Hero() {
 
         <Link
           href="/contact/"
-          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-slate-300/95 bg-white/95 px-6 py-3 text-sm font-semibold text-[#0B1324] whitespace-nowrap shrink-0 backdrop-blur-xs transition-colors duration-150 hover:border-sky-600 hover:bg-white hover:text-sky-700 dark:border-slate-700/80 dark:bg-[#0D1424]/92 dark:text-[#F4F7FB] dark:hover:border-sky-400/60 dark:hover:text-sky-300"
+          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-slate-300/95 bg-white/95 px-6 py-3 text-sm font-semibold text-[#0B1324] whitespace-nowrap shrink-0 transition-colors duration-150 hover:border-sky-600 hover:bg-white hover:text-sky-700 dark:border-slate-700/80 dark:bg-[#0D1424]/95 dark:text-[#F4F7FB] dark:hover:border-sky-400/60 dark:hover:text-sky-300"
         >
           Get In Touch
           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

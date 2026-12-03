@@ -7,7 +7,6 @@ import TiltCard from '../components/TiltCard';
 import PortfolioImage from '../components/PortfolioImage';
 import ProjectCard from '../components/ProjectCard';
 import SocialLinks from '../components/SocialLinks';
-import ThreeHeroScene from '../components/ThreeHeroScene';
 import HomeContextSection from '../components/HomeContextSection';
 import {
   DEVELOPER_FOCUS_AREAS,
@@ -354,14 +353,21 @@ export default function HomePage() {
       {/* 9. Structured Context & FAQ for SEO & AI Answer Engines */}
       <HomeContextSection />
 
-      {/* 10. Contact CTA with Interactive Three.js Background */}
+      {/* 10. Contact CTA with Lightweight Architectural Surface */}
       <section
         aria-labelledby="cta-heading"
         className="mx-auto max-w-6xl px-5 pb-16 sm:px-8 lg:pb-24"
       >
         <Reveal>
           <div className="relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white surface-shadow p-8 sm:p-12 lg:p-14 dark:border-slate-800/90 dark:bg-[#0D1424]">
-            <ThreeHeroScene variant="cta" className="opacity-55 dark:opacity-75" />
+            <div
+              aria-hidden="true"
+              className="arch-grid-surface pointer-events-none absolute inset-0 opacity-45 dark:opacity-35"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-sky-500/10 dark:bg-sky-400/10"
+            />
             <div className="relative z-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="lg:col-span-8 space-y-3">
                 <p className="text-sm font-medium text-sky-700 dark:text-sky-400">

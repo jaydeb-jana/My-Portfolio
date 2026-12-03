@@ -11,7 +11,7 @@ import { PORTFOLIO_IMAGES } from '../data/images';
  */
 export default function Footer() {
   const currentYear = new Date().getFullYear();
-  const ceoImage = PORTFOLIO_IMAGES.corporateFounder;
+  const brandLogo = PORTFOLIO_IMAGES.brandLogo;
 
   return (
     <footer className="border-t border-slate-200/90 bg-[#EBF0F7] text-[#3B4C66] dark:border-slate-800/80 dark:bg-[#050810] dark:text-[#A2B0C6] transition-colors duration-200">
@@ -23,12 +23,13 @@ export default function Footer() {
               href="/"
               className="inline-flex items-center gap-3 font-display text-xl font-bold tracking-tight text-[#0B1324] dark:text-[#F4F7FB]"
             >
-              <span className="h-9 w-9 overflow-hidden rounded-lg border border-sky-600/35 bg-[#050A14] dark:border-sky-400/40 shrink-0">
+              <span className="h-10 w-10 overflow-hidden rounded-full bg-[#050A14] ring-1 ring-sky-500/35 dark:ring-sky-400/45 shrink-0">
                 <Image
-                  src={ceoImage.localSrc}
-                  alt="Jaydeb Jana — CEO of Arventa Ventures"
-                  width={72}
-                  height={72}
+                  src={brandLogo.localSrc}
+                  alt={brandLogo.alt}
+                  width={80}
+                  height={80}
+                  sizes="40px"
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover object-center"
                 />

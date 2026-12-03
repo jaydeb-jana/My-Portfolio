@@ -3,6 +3,7 @@ import '@fortawesome/fontawesome-free/css/all.min.css';
 import './globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
+import ChatWidget from '../components/ChatWidget';
 import { ThemeProvider } from '../components/ThemeProvider';
 import { SITE_CONFIG } from '../data/profile';
 import { PORTFOLIO_IMAGES } from '../data/images';
@@ -30,7 +31,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 });
 
-const CEO_ICON_PATH = PORTFOLIO_IMAGES.corporateFounder.localSrc;
+const MAIN_FAVICON_PATH = PORTFOLIO_IMAGES.brandLogo.faviconSrc;
 
 export const metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
@@ -41,10 +42,10 @@ export const metadata = {
   }),
   icons: {
     icon: [
-      { url: CEO_ICON_PATH, type: 'image/png' },
+      { url: MAIN_FAVICON_PATH, type: 'image/png', sizes: '192x192' },
     ],
-    shortcut: [CEO_ICON_PATH],
-    apple: [CEO_ICON_PATH],
+    shortcut: [MAIN_FAVICON_PATH],
+    apple: [MAIN_FAVICON_PATH],
   },
   robots: {
     index: true,
@@ -100,6 +101,7 @@ export default function RootLayout({ children }) {
           </main>
 
           <Footer />
+          <ChatWidget />
         </ThemeProvider>
       </body>
     </html>

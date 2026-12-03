@@ -37,7 +37,6 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
   const prefersReducedMotion = useReducedMotion();
 
   const [[activeIndex, direction], setSlideState] = useState([0, 1]);
-  const [failedSrcMap, setFailedSrcMap] = useState({});
   const touchStartXRef = useRef(null);
 
   const goToSlide = useCallback(
@@ -61,9 +60,6 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
   }, [total]);
 
   const currentSlide = slides[activeIndex];
-  const resolvedSrc = failedSrcMap[currentSlide.id]
-    ? currentSlide.remoteSrc
-    : currentSlide.localSrc;
 
   const handleKeyDown = (event) => {
     if (event.key === 'ArrowRight') {
@@ -95,12 +91,6 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
       }
     }
     touchStartXRef.current = null;
-  };
-
-  const handleImageError = (slide) => {
-    if (!failedSrcMap[slide.id] && slide.remoteSrc && slide.remoteSrc !== slide.localSrc) {
-      setFailedSrcMap((prev) => ({ ...prev, [slide.id]: true }));
-    }
   };
 
   return (
@@ -138,23 +128,23 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
               exit={prefersReducedMotion ? { opacity: 0 } : 'exit'}
               transition={
                 prefersReducedMotion
-                  ? { duration: 0.2 }
+                  ? { duration: 0.18 }
                   : {
-                      x: { type: 'spring', stiffness: 260, damping: 30, mass: 0.9 },
-                      opacity: { duration: 0.32, ease: 'easeOut' },
+                      x: { duration: 0.28, ease: [0.16, 1, 0.3, 1] },
+                      opacity: { duration: 0.24, ease: 'easeOut' },
                     }
               }
               className="absolute inset-0 h-full w-full"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={resolvedSrc}
+                src={currentSlide.localSrc}
                 alt={currentSlide.alt}
                 width={currentSlide.width}
                 height={currentSlide.height}
                 loading={activeIndex === 0 ? 'eager' : 'lazy'}
                 decoding="async"
-                onError={() => handleImageError(currentSlide)}
+                fetchPriority={activeIndex === 0 ? 'high' : 'auto'}
                 className={`h-full w-full select-none ${
                   currentSlide.fit === 'contain'
                     ? 'object-contain bg-[#050A14] p-2'
@@ -164,10 +154,10 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
             </motion.div>
           </AnimatePresence>
 
-          {/* Top-Left Slide Counter Only (Play/Pause button removed) */}
+          {/* Top-Left Slide Counter Only */}
           <div className="absolute inset-x-0 top-0 z-20 flex items-center justify-between px-3.5 pt-3.5 pointer-events-none">
             <span
-              className="rounded-md bg-[#050810]/72 px-2.5 py-1 font-mono text-[11px] font-medium tabular-nums text-[#F4F7FB] backdrop-blur-sm"
+              className="rounded-md bg-[#050810]/82 px-2.5 py-1 font-mono text-[11px] font-medium tabular-nums text-[#F4F7FB]"
               aria-live="polite"
             >
               {String(activeIndex + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
@@ -179,7 +169,7 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
             type="button"
             onClick={prevSlide}
             aria-label="Previous portrait slide"
-            className="absolute left-3 top-1/2 z-20 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050810]/65 text-white backdrop-blur-sm transition-colors hover:border-sky-400/70 hover:bg-[#050810]/90"
+            className="absolute left-3 top-1/2 z-20 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050810]/78 text-white transition-colors hover:border-sky-400/70 hover:bg-[#050810]"
           >
             <ChevronLeft className="h-5 w-5" aria-hidden="true" />
           </button>
@@ -188,7 +178,7 @@ export default function HeroPhotoSlider({ slides = HERO_SLIDER_IMAGES }) {
             type="button"
             onClick={nextSlide}
             aria-label="Next portrait slide"
-            className="absolute right-3 top-1/2 z-20 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050810]/65 text-white backdrop-blur-sm transition-colors hover:border-sky-400/70 hover:bg-[#050810]/90"
+            className="absolute right-3 top-1/2 z-20 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#050810]/78 text-white transition-colors hover:border-sky-400/70 hover:bg-[#050810]"
           >
             <ChevronRight className="h-5 w-5" aria-hidden="true" />
           </button>

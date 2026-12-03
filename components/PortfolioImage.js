@@ -5,9 +5,9 @@ import Image from 'next/image';
 import { ImageOff } from 'lucide-react';
 
 /**
- * Resilient static-export image component.
- * Uses local /public/images/ asset first, automatically falls back to remoteSrc if needed,
- * and renders a polished architectural fallback surface if both fail.
+ * High-performance local WebP image component.
+ * Serves strictly self-hosted local /public/images/*.webp assets with
+ * clean architectural fallback if an asset ever fails to decode.
  */
 export default function PortfolioImage({
   image,
@@ -17,24 +17,15 @@ export default function PortfolioImage({
   sizes = '(max-width: 768px) 100vw, 50vw',
   fit = 'cover',
 }) {
-  const [stage, setStage] = useState('local'); // 'local' | 'remote' | 'fallback'
+  const [hasError, setHasError] = useState(false);
 
   if (!image) {
     return null;
   }
 
-  const activeSrc = stage === 'local' ? image.localSrc : image.remoteSrc;
   const fitClass = fit === 'contain' ? 'object-contain' : 'object-cover';
 
-  const handleError = () => {
-    if (stage === 'local' && image.remoteSrc) {
-      setStage('remote');
-    } else {
-      setStage('fallback');
-    }
-  };
-
-  if (stage === 'fallback') {
+  if (hasError) {
     return (
       <div
         role="img"
@@ -62,7 +53,7 @@ export default function PortfolioImage({
       className={`relative overflow-hidden bg-slate-100 dark:bg-[#0D1424] ${image.aspectClass || ''} ${className}`}
     >
       <Image
-        src={activeSrc}
+        src={image.localSrc}
         alt={image.alt}
         width={image.width}
         height={image.height}
@@ -70,7 +61,7 @@ export default function PortfolioImage({
         loading={priority ? undefined : 'lazy'}
         sizes={sizes}
         referrerPolicy="no-referrer"
-        onError={handleError}
+        onError={() => setHasError(true)}
         className={`h-full w-full ${fitClass} ${image.objectPosition || 'object-center'} ${imgClassName}`}
       />
     </div>

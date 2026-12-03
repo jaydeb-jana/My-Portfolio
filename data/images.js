@@ -1,17 +1,28 @@
 /**
- * Centralized image asset registry for Jaydeb Jana Personal Portfolio.
- * Every supplied personal photograph is stored locally under /public/images/
- * for reliable static hosting, with its original supplied URL preserved as a fallback.
+ * Centralized local WebP image asset registry for Jaydeb Jana Personal Portfolio.
+ * Every photograph and brand logo is stored locally under /public/images/ in high-quality
+ * compressed WebP format—zero external image links or third-party image hosts.
  */
 
 export const PORTFOLIO_IMAGES = {
+  brandLogo: {
+    id: 'jaydeb-main-logo',
+    localSrc: '/images/jaydeb-main-logo.webp',
+    faviconSrc: '/images/jaydeb-favicon.png',
+    alt: 'Jaydeb Jana — Founder & Developer Official Brand Logo',
+    width: 512,
+    height: 512,
+    aspectClass: 'aspect-square',
+    objectPosition: 'object-center',
+    caption: 'Jaydeb Jana — Founder & Developer',
+    placement: 'logo',
+  },
   corporateFounder: {
     id: 'corporate-founder',
-    localSrc: '/images/corporate-founder-portrait.png',
-    remoteSrc: 'https://i.ibb.co/jkTcpkQ1/file-00000000afd082438ac4c3d104247cf1.png',
+    localSrc: '/images/corporate-founder-portrait.webp',
     alt: 'Jaydeb Jana, Chief Executive Officer of Arventa Ventures, seated at an executive desk with Arventa Ventures branding',
-    width: 1254,
-    height: 1254,
+    width: 1200,
+    height: 1200,
     aspectClass: 'aspect-square',
     objectPosition: 'object-center',
     caption: 'Jaydeb Jana — Founder & CEO, Arventa Ventures',
@@ -19,8 +30,7 @@ export const PORTFOLIO_IMAGES = {
   },
   heroPortrait: {
     id: 'hero-portrait',
-    localSrc: '/images/personal-full-length-2.png',
-    remoteSrc: 'https://i.ibb.co/ZzbzZb0C/file-00000000128c82108ffc48209fe82fbf.png',
+    localSrc: '/images/personal-full-length-2.webp',
     alt: 'Portrait of Jaydeb Jana in a white striped shirt under warm evening lighting',
     width: 480,
     height: 640,
@@ -31,8 +41,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalWide: {
     id: 'personal-wide',
-    localSrc: '/images/personal-wide.png',
-    remoteSrc: 'https://i.ibb.co/hFnqJSxf/file-0000000013dc822fa044564ff0215e61.png',
+    localSrc: '/images/personal-wide.webp',
     alt: 'Jaydeb Jana in a white mandarin-collar shirt in a minimal indoor setting',
     width: 640,
     height: 281,
@@ -43,8 +52,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalSeated: {
     id: 'personal-seated',
-    localSrc: '/images/personal-seated.png',
-    remoteSrc: 'https://i.ibb.co/vFxczMk/file-00000000ea788210b88afdb2c6ce82b5.png',
+    localSrc: '/images/personal-seated.webp',
     alt: 'Seated portrait of Jaydeb Jana wearing a crisp white shirt and denim',
     width: 480,
     height: 640,
@@ -55,8 +63,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalMotorcycle: {
     id: 'personal-motorcycle',
-    localSrc: '/images/personal-motorcycle.png',
-    remoteSrc: 'https://i.ibb.co/svf6W0n0/file-00000000c6e082109f6fdf5094f5ddb6.png',
+    localSrc: '/images/personal-motorcycle.webp',
     alt: 'Jaydeb Jana seated on a white sports motorcycle outdoors in the evening',
     width: 480,
     height: 640,
@@ -67,8 +74,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalMirror: {
     id: 'personal-mirror',
-    localSrc: '/images/personal-mirror.png',
-    remoteSrc: 'https://i.ibb.co/wh3g06Xm/file-00000000ca18821089e71e93b3febe8a.png',
+    localSrc: '/images/personal-mirror.webp',
     alt: 'Indoor mirror portrait of Jaydeb Jana in a plaid shirt',
     width: 360,
     height: 640,
@@ -79,8 +85,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalCloseup: {
     id: 'personal-closeup',
-    localSrc: '/images/personal-closeup.png',
-    remoteSrc: 'https://i.ibb.co/mVvkTDYT/file-00000000669c81f4b4c5c27cf5bef4f1.png',
+    localSrc: '/images/personal-closeup.webp',
     alt: 'Close-up evening portrait of Jaydeb Jana',
     width: 640,
     height: 480,
@@ -91,8 +96,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalFullLength1: {
     id: 'personal-full-length-1',
-    localSrc: '/images/personal-full-length-1.png',
-    remoteSrc: 'https://i.ibb.co/cSW6qWzm/file-00000000fabc81f4848b4be13bfcb95f.png',
+    localSrc: '/images/personal-full-length-1.webp',
     alt: 'Full-length candid portrait of Jaydeb Jana standing under festive lighting',
     width: 480,
     height: 640,
@@ -103,8 +107,7 @@ export const PORTFOLIO_IMAGES = {
   },
   personalEvent: {
     id: 'personal-event',
-    localSrc: '/images/personal-event-portrait.png',
-    remoteSrc: 'https://i.ibb.co/q3KhJ3mq/file-00000000d40c8211b873ae5d5b2ab701.png',
+    localSrc: '/images/personal-event-portrait.webp',
     alt: 'Event portrait of Jaydeb Jana in a white striped shirt',
     width: 480,
     height: 640,
@@ -164,8 +167,7 @@ export const ABOUT_GALLERY_IMAGES = [
 export const SCHOOL_IMAGES = {
   logo: {
     id: 'champatala-school-logo',
-    localSrc: '/images/champatala-school-logo.png',
-    remoteSrc: 'https://i.ibb.co/TxDpdYX9/Screenshot-20260619-115704.png',
+    localSrc: '/images/champatala-school-logo.webp',
     alt: 'Official crest of Champatala High School (H.S.), Established 1949, Deshapran Block, Contai, Purba Medinipur',
     width: 640,
     height: 599,
@@ -176,7 +178,6 @@ export const SCHOOL_IMAGES = {
   campusMain: {
     id: 'champatala-campus-main',
     localSrc: '/images/champatala-campus-1.webp',
-    remoteSrc: 'https://i.ibb.co/Z1h5mv0B/unnamed.webp',
     alt: 'Main academic building and green courtyard of Champatala High School (H.S.) in Contai, Purba Medinipur',
     width: 800,
     height: 598,
@@ -187,7 +188,6 @@ export const SCHOOL_IMAGES = {
   campusCourtyard: {
     id: 'champatala-campus-courtyard',
     localSrc: '/images/champatala-campus-2.webp',
-    remoteSrc: 'https://i.ibb.co/8gh2tpwt/unnamed-1.webp',
     alt: 'Sunny open campus ground and student walkways at Champatala High School (H.S.)',
     width: 800,
     height: 1067,
@@ -198,7 +198,6 @@ export const SCHOOL_IMAGES = {
   campusMural: {
     id: 'champatala-campus-mural',
     localSrc: '/images/champatala-campus-3.webp',
-    remoteSrc: 'https://i.ibb.co/nsFF5vzz/unnamed-2.webp',
     alt: 'Heritage wall mural at Champatala High School (H.S.) featuring Established 1949, Swami Vivekananda, and Rabindranath Tagore',
     width: 800,
     height: 445,

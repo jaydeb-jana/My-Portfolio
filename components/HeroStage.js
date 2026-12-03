@@ -26,6 +26,7 @@ export default function HeroStage({ heroContent, identityStrip }) {
     if (prefersReducedMotion || total <= 1) return undefined;
 
     const timer = window.setInterval(() => {
+      if (typeof document !== 'undefined' && document.hidden) return;
       setBackdropIndex((prev) => getNextSlideIndex(prev, total));
     }, BACKDROP_AUTO_SLIDE_MS);
 
