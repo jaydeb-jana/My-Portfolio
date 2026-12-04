@@ -81,8 +81,16 @@ export default function ChatWidget() {
   const messagesEndRef = useRef(null);
   const launcherRef = useRef(null);
   const nextIdRef = useRef(1);
+  const abortControllerRef = useRef(null);
 
   const hasUserMessages = messages.some((m) => m.role === 'user');
+
+  // Abort any pending request if the widget unmounts
+  useEffect(() => {
+    return () => {
+      abortControllerRef.current?.abort();
+    };
+  }, []);
 
   // Auto-scroll to newest message
   useEffect(() => {
@@ -138,6 +146,14 @@ export default function ChatWidget() {
     }
 
     setIsLoading(true);
+    abortControllerRef.current?.abort();
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+    let timedOut = false;
+    const timeoutId = window.setTimeout(() => {
+      timedOut = true;
+      controller.abort();
+    }, 26000);
 
     try {
       const payloadMessages = nextMessages.map((item) => ({
@@ -149,6 +165,7 @@ export default function ChatWidget() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ messages: payloadMessages }),
+        signal: controller.signal,
       });
 
       let data = {};
@@ -160,7 +177,7 @@ export default function ChatWidget() {
 
       if (!res.ok) {
         const message =
-          data?.error || 'Unable to reach the AI assistant right now. Please try again.';
+          data?.error || 'Unable to reach the AI assistant right now. Please tap Retry.';
         setErrorMessage(message);
         setLastFailedInput(trimmed);
         return;
@@ -181,10 +198,18 @@ export default function ChatWidget() {
           content: replyText,
         },
       ]);
-    } catch {
-      setErrorMessage('Network issue while contacting the assistant. Please try again.');
+    } catch (err) {
+      if (timedOut || err?.name === 'AbortError') {
+        setErrorMessage('The assistant took too long to respond. Please tap Retry.');
+      } else {
+        setErrorMessage('Network issue while contacting the assistant. Please tap Retry.');
+      }
       setLastFailedInput(trimmed);
     } finally {
+      window.clearTimeout(timeoutId);
+      if (abortControllerRef.current === controller) {
+        abortControllerRef.current = null;
+      }
       setIsLoading(false);
     }
   };

@@ -40,9 +40,13 @@ export const metadata = {
     description: SITE_CONFIG.defaultDescription,
     path: '/',
   }),
+  authors: [{ name: 'Jaydeb Jana', url: SITE_CONFIG.siteUrl }],
+  creator: 'Jaydeb Jana',
+  publisher: 'Arventa Ventures',
+  category: 'Technology',
   icons: {
     icon: [
-      { url: MAIN_FAVICON_PATH, type: 'image/png', sizes: '192x192' },
+      { url: MAIN_FAVICON_PATH, type: 'image/png', sizes: '256x256' },
     ],
     shortcut: [MAIN_FAVICON_PATH],
     apple: [MAIN_FAVICON_PATH],
@@ -53,6 +57,13 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 };
 
@@ -81,6 +92,7 @@ export default function RootLayout({ children }) {
       suppressHydrationWarning
     >
       <head>
+        <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="min-h-screen flex flex-col bg-[#F6F8FC] text-[#0B1324] dark:bg-[#070B14] dark:text-[#F4F7FB] ambient-canvas">

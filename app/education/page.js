@@ -21,7 +21,11 @@ import {
   SCHOOL_PROFILE,
 } from '../../data/profile';
 import { SCHOOL_IMAGES } from '../../data/images';
-import { buildBreadcrumbJsonLd, buildPageMetadata } from '../../lib/seo';
+import {
+  buildBreadcrumbJsonLd,
+  buildEducationPageJsonLd,
+  buildPageMetadata,
+} from '../../lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Education — Jaydeb Jana | Champatala High School (H.S.) & Technical Study',
@@ -36,12 +40,17 @@ export default function EducationPage() {
     { label: 'Education', href: '/education/' },
   ];
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(breadcrumbItems);
+  const educationJsonLd = buildEducationPageJsonLd();
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(educationJsonLd) }}
       />
 
       {/* Editorial Opening Band */}

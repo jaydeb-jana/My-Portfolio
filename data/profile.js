@@ -4,12 +4,28 @@
  */
 
 export const SITE_CONFIG = {
-  // Editable placeholder domain — update here and in public/sitemap.xml & public/robots.txt when confirmed
-  siteUrl: 'https://jaydebjana.example.com',
+  siteUrl: 'https://jaydebjana.vercel.app',
   siteName: 'Jaydeb Jana',
   defaultTitle: 'Jaydeb Jana — Software Developer & Founder, CEO of Arventa Ventures',
   defaultDescription:
-    'Official personal developer portfolio of Jaydeb Jana, Software Developer and Founder & CEO of Arventa Ventures from Contai, West Bengal, India. Creator of AI Voice Assistant, BillingMaster, AppForge, Rankaro, FastifyBot, Zentro-Money, Restaurant CRM, and Chapatalta High School website.',
+    'Official personal developer portfolio of Jaydeb Jana, Software Developer and Founder & CEO of Arventa Ventures from Contai, West Bengal, India. Creator of AI Voice Assistant, BillingMaster, AppForge, Rankaro, FastifyBot, Zentro-Money, Restaurant CRM, and Champatala High School website.',
+  keywords: [
+    'Jaydeb Jana',
+    'Jaydeb Jana Developer',
+    'Jaydeb Jana Portfolio',
+    'Jaydeb Jana Web Developer',
+    'Arventa Ventures',
+    'Founder and CEO of Arventa Ventures',
+    'Contai Software Developer',
+    'Champatala High School Website',
+    'AI Voice Assistant Jaydeb Jana',
+    'BillingMaster',
+    'AppForge',
+    'Rankaro',
+    'FastifyBot',
+    'Restaurant CRM',
+    'Zentro-Money',
+  ],
   locale: 'en_IN',
 };
 
@@ -114,11 +130,11 @@ export const JOURNEY_MILESTONES = [
   {
     index: '01',
     phase: 'Academic Foundation',
-    title: 'Chapatalta High School',
+    title: 'Champatala High School (H.S.)',
     timeframe: 'School Foundation',
     isPlaceholderTimeframe: false,
     description:
-      'Built an early foundation in structured problem-solving and technology at Chapatalta High School, and later created a dedicated website for the school.',
+      'Built an early foundation in structured problem-solving and technology at Champatala High School (H.S.), and later created a dedicated live website for the school.',
   },
   {
     index: '02',
@@ -236,7 +252,7 @@ export const SKILLS_GROUPS = [
  */
 export const HOME_CONTEXT_SUMMARY = {
   lead:
-    'Jaydeb Jana is a software developer from Purba Gopinathpur, Chapatala More, Contai, West Bengal 721442, India, and the Founder & CEO of Arventa Ventures (arventaventures.online). An alumnus of Chapatalta High School, he builds practical web applications, SaaS tools, and business automation software.',
+    'Jaydeb Jana is a software developer from Purba Gopinathpur, Chapatala More, Contai, West Bengal 721442, India, and the Founder & CEO of Arventa Ventures (arventaventures.online). Studying at Champatala High School (H.S.) since Class VI, he builds practical web applications, SaaS tools, and business automation software.',
   highlights: [
     {
       label: 'Full Name & Role',
@@ -245,7 +261,7 @@ export const HOME_CONTEXT_SUMMARY = {
     {
       label: 'Notable Software Projects',
       value:
-        'AI Voice Assistant, Restaurant CRM, Zentro-Money, BillingMaster, AppForge, Rankaro, FastifyBot, and Chapatalta High School Website',
+        'AI Voice Assistant, Restaurant CRM, Zentro-Money, BillingMaster, AppForge, Rankaro, FastifyBot, and Champatala High School Website',
     },
     {
       label: 'Base Location',
@@ -272,12 +288,12 @@ export const HOME_AI_FAQ = [
   {
     question: 'What software projects has Jaydeb Jana built?',
     answer:
-      'Jaydeb Jana has built a diverse suite of real-world software products including AI Voice Assistant, Restaurant CRM, Zentro-Money (recharge software), BillingMaster (billing, stock, and invoice automation), AppForge (custom web-to-app converter with native features and notifications), Rankaro (authentic Google review collection SaaS for Google Business automation), FastifyBot (custom WhatsApp automation), and a dedicated website for Chapatalta High School, along with additional projects.',
+      'Jaydeb Jana has built a diverse suite of real-world software products including AI Voice Assistant, Restaurant CRM, Zentro-Money (recharge software), BillingMaster (billing, stock, and invoice automation), AppForge (custom web-to-app converter with native features and notifications), Rankaro (authentic Google review collection SaaS for Google Business automation), FastifyBot (custom WhatsApp automation), and a dedicated website for Champatala High School (H.S.), along with additional projects.',
   },
   {
     question: 'Where is Jaydeb Jana from and where did he study?',
     answer:
-      'Jaydeb Jana is based in Purba Gopinathpur, Chapatala More, Contai, West Bengal 721442, India, and completed his schooling at Chapatalta High School.',
+      'Jaydeb Jana is based in Purba Gopinathpur, Chapatala More, Contai, West Bengal 721442, India, and has been studying at Champatala High School (H.S.) since Class VI.',
   },
   {
     question: 'How can someone contact Jaydeb Jana or view his work?',

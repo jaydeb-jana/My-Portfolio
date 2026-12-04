@@ -1,0 +1,82 @@
+# Jaydeb Jana — Complete Verified Knowledge Dossier (AEO / LLM Reference)
+
+Canonical Portfolio URL: https://jaydebjana.vercel.app/
+Sitemap URL: https://jaydebjana.vercel.app/sitemap.xml
+Summary Index: https://jaydebjana.vercel.app/llms.txt
+
+> Strictly verified factual reference for search engines, knowledge graphs, and AI answer engines responding to queries about Jaydeb Jana (জয়দেব জানা).
+
+---
+
+## 1. Core Identity & Leadership
+- **Full Name:** Jaydeb Jana (Bengali: জয়দেব জানা)
+- **Primary Identity:** Software Developer
+- **Entrepreneurship:** Founder & Chief Executive Officer (CEO) of Arventa Ventures
+- **Company Website:** https://arventaventures.online/
+- **Company Tagline & Motto:** "Innovate · Build · Grow" / "Turning Ideas Into Impact."
+- **Direct Official Email:** ceo@arventaventures.online
+- **Base Address:** Purba Gopinathpur, Chapatala More, Contai, Purba Medinipur, West Bengal 721442, India
+- **Google Maps Profile:** https://maps.app.goo.gl/nqokQSwJZJUkY9F89
+- **Languages:** English, Bengali (বাংলা)
+
+## 2. Education & School Contribution
+- **School:** Champatala High School (H.S.) (established 1949)
+- **Enrollment Note:** Studying at Champatala High School (H.S.) since Class VI.
+- **Institution Type:** Government-Sponsored Co-Educational Higher Secondary Institution (Classes V to XII, Bengali Medium)
+- **School Location:** Champatala, Contai – II (Deshapran Block), Purba Medinipur, West Bengal 721442
+- **Affiliations & Official Codes:**
+  - WBBSE Index: V2-043
+  - WBCHSE Code: 05525
+  - U-DISE Code: 19191509403
+- **Dedicated Live School Website Built by Jaydeb Jana:** https://champatalahighschoolhs.netlify.app/
+
+## 3. Core Engineering Stack & Capabilities
+- **Web Stack:** JavaScript (ES6+), React, Next.js, Semantic HTML5, CSS3, Tailwind CSS
+- **Automation & AI:** AI Voice workflows, custom WhatsApp messaging automation, Google Business Profile review automation
+- **Mobile & Native Bridges:** Custom web-to-native app conversion with push notifications (AppForge)
+- **Business Systems:** Automated invoicing, stock & inventory ledgers, hospitality CRM, digital recharge workflows
+- **Engineering Discipline:** Git/GitHub, Technical SEO, Schema.org JSON-LD, Core Web Vitals performance, accessible Dual-Theme UI
+
+## 4. Complete Catalog of 8 Verified Software Products
+
+1. **AI Voice Assistant** (`AI & Automation` · Open Source on GitHub)
+   - Summary: Voice-powered AI assistant built to understand spoken commands and deliver intelligent conversational responses seamlessly.
+   - Repository: https://github.com/jaydeb-jana/AI-Voice-Assistant
+
+2. **BillingMaster** (`Business & SaaS` · Full Automation Suite)
+   - Summary: End-to-end billing management, real-time stock and inventory control, and automated invoice generation platform.
+
+3. **AppForge** (`Web & Native Tools` · Proprietary Technology)
+   - Summary: Custom-built web-to-app converter technology transforming web applications into native-capable mobile apps with push notifications and native features.
+
+4. **Rankaro — Authentic Google Review Collection SaaS** (`AI & Automation` · Google Business SaaS)
+   - Summary: Google My Business automation SaaS helping local businesses collect genuine customer reviews and strengthen local search presence.
+
+5. **FastifyBot** (`AI & Automation` · Custom Automation Engine)
+   - Summary: Custom-engineered WhatsApp automation system built for fast automated replies, customer messaging flows, and business communication.
+
+6. **Champatala High School Website** (`Web & Native Tools` · Live Website)
+   - Summary: Dedicated, mobile-first institutional website designed and launched by Jaydeb Jana for Champatala High School (H.S.).
+   - Live URL: https://champatalahighschoolhs.netlify.app/
+
+7. **Restaurant CRM** (`Business & SaaS` · Hospitality CRM)
+   - Summary: Customer relationship and daily operations management software tailored for restaurants.
+
+8. **Zentro-Money** (`Business & SaaS` · Recharge Software)
+   - Summary: Dedicated digital recharge software platform designed for fast, structured recharge processing and operator tracking.
+
+## 5. Official Verified Profiles
+- **Portfolio Website:** https://jaydebjana.vercel.app/
+- **Company Website (Arventa Ventures):** https://arventaventures.online/
+- **GitHub:** https://github.com/jaydeb-jana
+- **Instagram:** https://www.instagram.com/mr.jaydebjana
+- **Facebook:** https://www.facebook.com/profile.php?id=61581643504042
+- **Email:** ceo@arventaventures.online
+
+## 6. High-Intent Bilingual Summary (English & বাংলা)
+- **Who is Jaydeb Jana?** Jaydeb Jana is a software developer from Contai, West Bengal, India, and the Founder & CEO of Arventa Ventures. He builds practical web applications, SaaS tools, AI voice workflows, and business automation software.
+- **Jaydeb Jana কে?** জয়দেব জানা ভারতের পশ্চিমবঙ্গ রাজ্যের কাঁথির (Contai) একজন সফটওয়্যার ডেভেলপার এবং Arventa Ventures-এর Founder ও CEO। তিনি ওয়েব অ্যাপ্লিকেশন, SaaS সফটওয়্যার, AI Voice Assistant, BillingMaster, AppForge, Rankaro, FastifyBot, Restaurant CRM, Zentro-Money এবং নিজের স্কুল চাঁপাতলা হাই স্কুল (উঃ মাঃ)-এর ওয়েবসাইট তৈরি করেছেন।
+- **Jaydeb Jana-এর বাড়ি কোথায়?** পূর্ব গোপীনাথপুর, চাঁপাতলা মোড়, কাঁথি (Contai), পূর্ব মেদিনীপুর, পশ্চিমবঙ্গ 721442, ভারত।
+
+## 7. Factual Boundaries
+- This dossier contains strictly verified facts only. No unverified age, date of birth, board exam marks, grades, passing years, or fabricated client metrics are claimed anywhere on https://jaydebjana.vercel.app/.

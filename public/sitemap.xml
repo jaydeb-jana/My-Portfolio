@@ -1,38 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace https://jaydebjana.example.com with your confirmed canonical domain before final deployment -->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
-    <loc>https://jaydebjana.example.com/</loc>
-    <changefreq>monthly</changefreq>
+    <loc>https://jaydebjana.vercel.app/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/jaydeb-main-logo.webp</image:loc>
+      <image:title>Jaydeb Jana — Founder &amp; Developer Official Brand Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/personal-full-length-2.webp</image:loc>
+      <image:title>Jaydeb Jana — Software Developer &amp; Founder, CEO of Arventa Ventures</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/corporate-founder-portrait.webp</image:loc>
+      <image:title>Jaydeb Jana, Chief Executive Officer of Arventa Ventures</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://jaydebjana.example.com/about/</loc>
+    <loc>https://jaydebjana.vercel.app/about/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/personal-wide.webp</image:loc>
+      <image:title>Jaydeb Jana in Contai, West Bengal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/personal-seated.webp</image:loc>
+      <image:title>Jaydeb Jana Portrait</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jaydebjana.vercel.app/projects/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jaydebjana.example.com/education/</loc>
+    <loc>https://jaydebjana.vercel.app/faq/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jaydebjana.vercel.app/education/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/champatala-school-logo.webp</image:loc>
+      <image:title>Champatala High School (H.S.) Official Crest — Estd. 1949</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jaydebjana.vercel.app/images/champatala-campus-1.webp</image:loc>
+      <image:title>Champatala High School (H.S.) Main Campus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jaydebjana.vercel.app/contact/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jaydebjana.example.com/projects/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jaydebjana.example.com/faq/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jaydebjana.example.com/contact/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jaydebjana.example.com/privacy-policy/</loc>
+    <loc>https://jaydebjana.vercel.app/privacy-policy/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

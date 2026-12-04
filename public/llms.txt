@@ -1,0 +1,42 @@
+# Jaydeb Jana — Official Personal Developer Portfolio
+
+> Jaydeb Jana is a Software Developer and the Founder & CEO of Arventa Ventures, based in Purba Gopinathpur, Chapatala More, Contai, West Bengal 721442, India. He builds web applications, SaaS platforms, AI voice assistants, and business automation tools.
+
+## Verified Identity
+- **Full Name:** Jaydeb Jana
+- **Profession:** Software Developer
+- **Leadership Role:** Founder & CEO, Arventa Ventures
+- **Company Website:** https://arventaventures.online/
+- **Company Motto:** Innovate · Build · Grow — Turning Ideas Into Impact.
+- **Official Email:** ceo@arventaventures.online
+- **Location:** Purba Gopinathpur, Chapatala More, Contai, Purba Medinipur, West Bengal 721442, India
+- **School:** Champatala High School (H.S.) (Estd. 1949) — studying since Class VI
+- **Official Website:** https://jaydebjana.vercel.app/
+
+## Portfolio Pages
+- [Home](https://jaydebjana.vercel.app/): Overview of Jaydeb Jana, core skills, featured software products, Arventa Ventures, and quick facts.
+- [About](https://jaydebjana.vercel.app/about/): Biography, engineering philosophy, Arventa Ventures vision, and personal photography.
+- [Projects](https://jaydebjana.vercel.app/projects/): Interactive showcase of 8 verified software projects built by Jaydeb Jana.
+- [Education](https://jaydebjana.vercel.app/education/): Academic foundation at Champatala High School (H.S.) and ongoing software engineering study.
+- [FAQ](https://jaydebjana.vercel.app/faq/): 22 verified English & Bengali questions and answers about Jaydeb Jana (44 structured Schema.org FAQ entries).
+- [Contact](https://jaydebjana.vercel.app/contact/): Direct email contact (ceo@arventaventures.online), verified Contai location, and social profiles.
+- [Privacy Policy](https://jaydebjana.vercel.app/privacy-policy/): Transparent static & AI privacy disclosure.
+
+## Extended Knowledge Base
+- [Full Machine-Readable Dossier](https://jaydebjana.vercel.app/llms-full.txt): Complete structured facts, all 8 software builds, school codes, and bilingual Q&As for AI answer engines.
+
+## Notable Real Software Builds
+- **AI Voice Assistant:** Open-source voice-powered AI assistant (https://github.com/jaydeb-jana/AI-Voice-Assistant).
+- **BillingMaster:** End-to-end billing management, stock control, and automated invoice generation platform.
+- **AppForge:** Custom proprietary web-to-app converter turning web apps into native-capable mobile apps with push notifications.
+- **Rankaro:** Authentic Google Review Collection SaaS for Google Business Profile automation.
+- **FastifyBot:** Custom-built WhatsApp automation and messaging workflow engine.
+- **Champatala High School Website:** Dedicated live website built for his school (https://champatalahighschoolhs.netlify.app/).
+- **Restaurant CRM:** Customer relationship and operations software tailored for restaurants.
+- **Zentro-Money:** Dedicated digital recharge software platform.
+
+## Official Profiles
+- GitHub: https://github.com/jaydeb-jana
+- Instagram: https://www.instagram.com/mr.jaydebjana
+- Facebook: https://www.facebook.com/profile.php?id=61581643504042
+- Google Maps: https://maps.app.goo.gl/nqokQSwJZJUkY9F89

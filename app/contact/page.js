@@ -10,7 +10,11 @@ import TiltCard from '../../components/TiltCard';
 import PortfolioImage from '../../components/PortfolioImage';
 import { CONTACT_COLLAB_AREAS, PROFILE } from '../../data/profile';
 import { PORTFOLIO_IMAGES } from '../../data/images';
-import { buildBreadcrumbJsonLd, buildPageMetadata } from '../../lib/seo';
+import {
+  buildBreadcrumbJsonLd,
+  buildContactPageJsonLd,
+  buildPageMetadata,
+} from '../../lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Contact Jaydeb Jana — Software Developer & Founder, CEO of Arventa Ventures',
@@ -25,12 +29,17 @@ export default function ContactPage() {
     { label: 'Contact', href: '/contact/' },
   ];
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(breadcrumbItems);
+  const contactJsonLd = buildContactPageJsonLd();
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }}
       />
 
       {/* Editorial Opening Band */}

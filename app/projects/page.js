@@ -7,7 +7,11 @@ import Reveal from '../../components/Reveal';
 import TiltCard from '../../components/TiltCard';
 import { PROFILE } from '../../data/profile';
 import { PROJECTS, PROJECT_WORKFLOW_STEPS } from '../../data/projects';
-import { buildBreadcrumbJsonLd, buildPageMetadata } from '../../lib/seo';
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  buildProjectsPageJsonLd,
+} from '../../lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Projects — Jaydeb Jana | AI, SaaS, Automation & Web Builds',
@@ -45,12 +49,17 @@ export default function ProjectsPage() {
     { label: 'Projects', href: '/projects/' },
   ];
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(breadcrumbItems);
+  const projectsJsonLd = buildProjectsPageJsonLd();
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectsJsonLd) }}
       />
 
       {/* Editorial Opening Band */}
